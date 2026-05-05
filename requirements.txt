@@ -1,0 +1,5 @@
+torch
+ultralytics
+python-vali
+nvtx
+opencv-python-headless
